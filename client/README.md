@@ -52,5 +52,5 @@ cd client
 # Installer les dépendances
 npm install
 
-# Lancer le serveur de développement Vite
+# Lancer le serveur de développement  Vite
 npm run dev
